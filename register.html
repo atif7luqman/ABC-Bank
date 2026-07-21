@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card register-card">
+
+        <h1>Create Account</h1>
+
+        <form id="registerForm">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label>CNIC</label>
+                <input
+                    type="text"
+                    id="cnic"
+                    placeholder="42101XXXXXXXXX"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone</label>
+                <input
+                    type="text"
+                    id="phone"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label>Initial Deposit</label>
+                <input
+                    type="number"
+                    id="deposit"
+                    value="0"
+                    min="0">
+            </div>
+
+            <button class="btn" type="submit">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <p class="register-link">
+
+            Already have an account?
+
+            <a href="index.html">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

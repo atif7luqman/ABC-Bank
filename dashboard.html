@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card" style="width:700px;">
+
+        <h1>🏦 Simple Bank</h1>
+
+        <hr><br>
+
+        <h3>Account Information</h3>
+
+        <p><strong>Account No:</strong> <span id="accountNo"></span></p>
+
+        <p><strong>Name:</strong> <span id="accountName"></span></p>
+
+        <p><strong>Balance:</strong>
+            <span id="balance"></span>
+        </p>
+
+        <br>
+
+        <hr>
+
+        <h3>Deposit</h3>
+
+        <input
+            type="number"
+            id="depositAmount"
+            placeholder="Enter Amount">
+
+        <br><br>
+
+        <button
+            class="btn"
+            onclick="depositMoney()">
+
+            Deposit
+
+        </button>
+
+        <br><br>
+
+        <hr>
+
+        <h3>Withdraw</h3>
+
+        <input
+            type="number"
+            id="withdrawAmount"
+            placeholder="Enter Amount">
+
+        <br><br>
+
+        <button
+            class="btn"
+            onclick="withdrawMoney()">
+
+            Withdraw
+
+        </button>
+
+        <br><br>
+
+        <hr>
+
+        <h3>Transfer</h3>
+
+        <input
+            type="text"
+            id="receiverAccount"
+            placeholder="Receiver Account Number">
+
+        <br><br>
+
+        <input
+            type="number"
+            id="transferAmount"
+            placeholder="Amount">
+
+        <br><br>
+
+        <button
+            class="btn"
+            onclick="transferMoney()">
+
+            Transfer
+
+        </button>
+
+        <br><br>
+
+        <hr>
+
+        <h3>Transaction History</h3>
+
+        <table border="1" width="100%" cellpadding="8">
+
+            <thead>
+
+                <tr>
+
+                    <th>Date</th>
+
+                    <th>Type</th>
+
+                    <th>Amount</th>
+
+                    <th>Balance</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="historyBody">
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <button
+            class="btn"
+            onclick="logout()">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
